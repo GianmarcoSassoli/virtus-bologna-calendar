@@ -289,7 +289,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:lba-25434@virtus-calendar
-DTSTAMP:20261201T073808Z
+DTSTAMP:20261207T211843Z
 DTSTART:20261207T190000Z
 DTEND:20261207T210000Z
 SUMMARY:🇮🇹 @ Nutribullet Treviso Basket
@@ -786,7 +786,8 @@ DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
 SUMMARY:🇮🇹 vs. Nutribullet Treviso Basket
 DESCRIPTION:LBA – 28° Giornata\nOrario non ancora ufficializzato: il cal
- endario si aggiorna da solo.\nFonte: legabasket.it
+ endario si aggiorna da solo.\nAndata (07/12/2026): Nutribullet Treviso Bas
+ ket 80 – 100 Virtus Bologna\nFonte: legabasket.it
 CATEGORIES:LBA
 STATUS:TENTATIVE
 END:VEVENT
