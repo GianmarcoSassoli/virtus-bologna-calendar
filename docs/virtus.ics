@@ -304,18 +304,18 @@ DTSTAMP:20260101T000000Z
 DTSTART:20261211T193000Z
 DTEND:20261211T213000Z
 SUMMARY:🇪🇺 vs. Maccabi Rapyd Tel Aviv
-LOCATION:Virtus Arena\, Viale della Fiera\, 40128\, Bologna
+LOCATION:Unipol Hall\, Via Della Fiera 20\, 40127 Bologna\, Italy
 DESCRIPTION:EuroLeague – Round 16\nFonte: euroleaguebasketball.net
 CATEGORIES:EuroLeague
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:lba-25440@virtus-calendar
-DTSTAMP:20261209T133033Z
+DTSTAMP:20261211T110410Z
 DTSTART:20261213T171500Z
 DTEND:20261213T191500Z
 SUMMARY:🇮🇹 vs. APU Old Wild West Udine
-LOCATION:PalaDozza\, Bologna
+LOCATION:Unipol Hall\, Bologna
 DESCRIPTION:LBA – 11° Giornata\nFonte: legabasket.it
 CATEGORIES:LBA
 STATUS:CONFIRMED
@@ -326,7 +326,7 @@ DTSTAMP:20260101T000000Z
 DTSTART:20261215T193000Z
 DTEND:20261215T213000Z
 SUMMARY:🇪🇺 vs. LDLC ASVEL Villeurbanne
-LOCATION:Virtus Arena\, Viale della Fiera\, 40128\, Bologna
+LOCATION:Unipol Hall\, Via Della Fiera 20\, 40127 Bologna\, Italy
 DESCRIPTION:EuroLeague – Round 17\nFonte: euroleaguebasketball.net
 CATEGORIES:EuroLeague
 STATUS:CONFIRMED
@@ -359,18 +359,18 @@ DTSTAMP:20260101T000000Z
 DTSTART:20261222T193000Z
 DTEND:20261222T213000Z
 SUMMARY:🇪🇺 vs. Real Madrid
-LOCATION:Virtus Arena\, Viale della Fiera\, 40128\, Bologna
+LOCATION:Unipol Hall\, Via Della Fiera 20\, 40127 Bologna\, Italy
 DESCRIPTION:EuroLeague – Round 19\nFonte: euroleaguebasketball.net
 CATEGORIES:EuroLeague
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:lba-25456@virtus-calendar
-DTSTAMP:20261102T085628Z
+DTSTAMP:20261211T110552Z
 DTSTART:20261226T190000Z
 DTEND:20261226T210000Z
 SUMMARY:🇮🇹 vs. Bertram Derthona Tortona
-LOCATION:PalaDozza\, Bologna
+LOCATION:Unipol Hall\, Bologna
 DESCRIPTION:LBA – 13° Giornata\nFonte: legabasket.it
 CATEGORIES:LBA
 STATUS:CONFIRMED
@@ -381,7 +381,7 @@ DTSTAMP:20260101T000000Z
 DTSTART:20261230T193000Z
 DTEND:20261230T213000Z
 SUMMARY:🇪🇺 vs. Armani Olimpia Milan
-LOCATION:Virtus Arena\, Viale della Fiera\, 40128\, Bologna
+LOCATION:Unipol Hall\, Via Della Fiera 20\, 40127 Bologna\, Italy
 DESCRIPTION:EuroLeague – Round 20\nAndata (29/09/2026): Armani Olimpia Mi
  lan 87 – 85 Virtus Bologna\nFonte: euroleaguebasketball.net
 CATEGORIES:EuroLeague
@@ -412,15 +412,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:lba-25472@virtus-calendar
-DTSTAMP:20260804T090009Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-TRANSP:TRANSPARENT
+DTSTAMP:20261211T131551Z
+DTSTART:20270110T180000Z
+DTEND:20270110T200000Z
 SUMMARY:🇮🇹 vs. Acqua S.Bernardo Cantù
-DESCRIPTION:LBA – 15° Giornata\nOrario non ancora ufficializzato: il cal
- endario si aggiorna da solo.\nFonte: legabasket.it
+LOCATION:Unipol Hall\, Bologna
+DESCRIPTION:LBA – 15° Giornata\nFonte: legabasket.it
 CATEGORIES:LBA
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:euroleague-E2026_216@virtus-calendar
@@ -428,7 +427,7 @@ DTSTAMP:20260101T000000Z
 DTSTART:20270112T193000Z
 DTEND:20270112T213000Z
 SUMMARY:🇪🇺 vs. Anadolu Efes Istanbul
-LOCATION:Virtus Arena\, Viale della Fiera\, 40128\, Bologna
+LOCATION:Unipol Hall\, Via Della Fiera 20\, 40127 Bologna\, Italy
 DESCRIPTION:EuroLeague – Round 22\nAndata (13/11/2026): Anadolu Efes Ista
  nbul 103 – 91 Virtus Bologna\nFonte: euroleaguebasketball.net
 CATEGORIES:EuroLeague
@@ -440,23 +439,22 @@ DTSTAMP:20260101T000000Z
 DTSTART:20270115T193000Z
 DTEND:20270115T213000Z
 SUMMARY:🇪🇺 vs. FC Barcelona
-LOCATION:Virtus Arena\, Viale della Fiera\, 40128\, Bologna
+LOCATION:Unipol Hall\, Via Della Fiera 20\, 40127 Bologna\, Italy
 DESCRIPTION:EuroLeague – Round 23\nFonte: euroleaguebasketball.net
 CATEGORIES:EuroLeague
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:lba-25484@virtus-calendar
-DTSTAMP:20260804T090016Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-TRANSP:TRANSPARENT
+DTSTAMP:20261211T132648Z
+DTSTART:20270118T190000Z
+DTEND:20270118T210000Z
 SUMMARY:🇮🇹 @ Longobardi Scafati Basket
-DESCRIPTION:LBA – 16° Giornata\nOrario non ancora ufficializzato: il cal
- endario si aggiorna da solo.\nAndata (18/10/2026): Virtus Bologna 108 – 
- 83 Longobardi Scafati Basket\nFonte: legabasket.it
+LOCATION:Beta Ricambi Arena PalaMangano\, Scafati
+DESCRIPTION:LBA – 16° Giornata\nAndata (18/10/2026): Virtus Bologna 108 
+ – 83 Longobardi Scafati Basket\nFonte: legabasket.it
 CATEGORIES:LBA
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:euroleague-E2026_238@virtus-calendar
@@ -472,16 +470,15 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:lba-25488@virtus-calendar
-DTSTAMP:20260804T090017Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-TRANSP:TRANSPARENT
+DTSTAMP:20261211T134015Z
+DTSTART:20270125T190000Z
+DTEND:20270125T210000Z
 SUMMARY:🇮🇹 vs. Armani Olimpia Milano
-DESCRIPTION:LBA – 17° Giornata\nOrario non ancora ufficializzato: il cal
- endario si aggiorna da solo.\nAndata (25/10/2026): Armani Olimpia Milano 9
- 4 – 98 Virtus Bologna\nFonte: legabasket.it
+LOCATION:Unipol Hall\, Bologna
+DESCRIPTION:LBA – 17° Giornata\nAndata (25/10/2026): Armani Olimpia Mila
+ no 94 – 98 Virtus Bologna\nFonte: legabasket.it
 CATEGORIES:LBA
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:euroleague-E2026_244@virtus-calendar
@@ -489,7 +486,7 @@ DTSTAMP:20260101T000000Z
 DTSTART:20270128T193000Z
 DTEND:20270128T213000Z
 SUMMARY:🇪🇺 vs. Paris Basketball
-LOCATION:Virtus Arena\, Viale della Fiera\, 40128\, Bologna
+LOCATION:Unipol Hall\, Via Della Fiera 20\, 40127 Bologna\, Italy
 DESCRIPTION:EuroLeague – Round 25\nAndata (14/10/2026): Paris Basketball 
  94 – 96 Virtus Bologna\nFonte: euroleaguebasketball.net
 CATEGORIES:EuroLeague
@@ -497,16 +494,15 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:lba-25500@virtus-calendar
-DTSTAMP:20260804T090024Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-TRANSP:TRANSPARENT
+DTSTAMP:20261211T134547Z
+DTSTART:20270131T143000Z
+DTEND:20270131T163000Z
 SUMMARY:🇮🇹 @ Maxima Roma
-DESCRIPTION:LBA – 18° Giornata\nOrario non ancora ufficializzato: il cal
- endario si aggiorna da solo.\nAndata (04/10/2026): Virtus Bologna 98 – 8
- 9 Maxima Roma\nFonte: legabasket.it
+LOCATION:PalaEur\, Roma
+DESCRIPTION:LBA – 18° Giornata\nAndata (04/10/2026): Virtus Bologna 98 
+ – 89 Maxima Roma\nFonte: legabasket.it
 CATEGORIES:LBA
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:euroleague-E2026_251@virtus-calendar
@@ -515,7 +511,8 @@ DTSTART:20270202T190500Z
 DTEND:20270202T210500Z
 SUMMARY:🇪🇺 @ Maccabi Rapyd Tel Aviv
 LOCATION:Spyros Kyprianou Athletic Center
-DESCRIPTION:EuroLeague – Round 26\nFonte: euroleaguebasketball.net
+DESCRIPTION:EuroLeague – Round 26\nAndata (11/12/2026): Virtus Bologna 10
+ 0 – 87 Maccabi Rapyd Tel Aviv\nFonte: euroleaguebasketball.net
 CATEGORIES:EuroLeague
 STATUS:CONFIRMED
 END:VEVENT
@@ -550,7 +547,7 @@ DTSTAMP:20260101T000000Z
 DTSTART:20270211T193000Z
 DTEND:20270211T213000Z
 SUMMARY:🇪🇺 vs. FC Bayern Munich
-LOCATION:Virtus Arena\, Viale della Fiera\, 40128\, Bologna
+LOCATION:Unipol Hall\, Via Della Fiera 20\, 40127 Bologna\, Italy
 DESCRIPTION:EuroLeague – Round 28\nAndata (08/10/2026): FC Bayern Munich 
  87 – 94 Virtus Bologna\nFonte: euroleaguebasketball.net
 CATEGORIES:EuroLeague
@@ -575,7 +572,7 @@ DTSTAMP:20260101T000000Z
 DTSTART:20270304T193000Z
 DTEND:20270304T213000Z
 SUMMARY:🇪🇺 vs. Hapoel IBI Tel Aviv
-LOCATION:Virtus Arena\, Viale della Fiera\, 40128\, Bologna
+LOCATION:Unipol Hall\, Via Della Fiera 20\, 40127 Bologna\, Italy
 DESCRIPTION:EuroLeague – Round 29\nAndata (21/10/2026): Hapoel IBI Tel Av
  iv 90 – 81 Virtus Bologna\nFonte: euroleaguebasketball.net
 CATEGORIES:EuroLeague
@@ -600,7 +597,7 @@ DTSTAMP:20260101T000000Z
 DTSTART:20270309T193000Z
 DTEND:20270309T213000Z
 SUMMARY:🇪🇺 vs. Fenerbahce Tarfin Istanbul
-LOCATION:Virtus Arena\, Viale della Fiera\, 40128\, Bologna
+LOCATION:Unipol Hall\, Via Della Fiera 20\, 40127 Bologna\, Italy
 DESCRIPTION:EuroLeague – Round 30\nAndata (25/09/2026): Fenerbahce Tarfin
   Istanbul 78 – 68 Virtus Bologna\nFonte: euroleaguebasketball.net
 CATEGORIES:EuroLeague
@@ -697,7 +694,7 @@ DTSTAMP:20260101T000000Z
 DTSTART:20270331T183000Z
 DTEND:20270331T203000Z
 SUMMARY:🇪🇺 vs. Crvena Zvezda Meridianbet Belgrade
-LOCATION:Virtus Arena\, Viale della Fiera\, 40128\, Bologna
+LOCATION:Unipol Hall\, Via Della Fiera 20\, 40127 Bologna\, Italy
 DESCRIPTION:EuroLeague – Round 35\nAndata (24/11/2026): Crvena Zvezda Mer
  idianbet Belgrade 84 – 108 Virtus Bologna\nFonte: euroleaguebasketball.n
  et
@@ -723,7 +720,7 @@ DTSTAMP:20260101T000000Z
 DTSTART:20270406T183000Z
 DTEND:20270406T203000Z
 SUMMARY:🇪🇺 vs. Valencia Basket
-LOCATION:Virtus Arena\, Viale della Fiera\, 40128\, Bologna
+LOCATION:Unipol Hall\, Via Della Fiera 20\, 40127 Bologna\, Italy
 DESCRIPTION:EuroLeague – Round 36\nAndata (19/11/2026): Valencia Basket 9
  2 – 87 Virtus Bologna\nFonte: euroleaguebasketball.net
 CATEGORIES:EuroLeague
