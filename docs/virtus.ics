@@ -344,7 +344,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:lba-25453@virtus-calendar
-DTSTAMP:20261214T144037Z
+DTSTAMP:20261220T202905Z
 DTSTART:20261220T183000Z
 DTEND:20261220T203000Z
 SUMMARY:🇮🇹 @ UNA Hotels Reggio Emilia
@@ -538,7 +538,8 @@ DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
 SUMMARY:🇮🇹 vs. UNA Hotels Reggio Emilia
 DESCRIPTION:LBA – 19° Giornata\nOrario non ancora ufficializzato: il cal
- endario si aggiorna da solo.\nFonte: legabasket.it
+ endario si aggiorna da solo.\nAndata (20/12/2026): UNA Hotels Reggio Emili
+ a 78 – 107 Virtus Bologna\nFonte: legabasket.it
 CATEGORIES:LBA
 STATUS:TENTATIVE
 END:VEVENT
