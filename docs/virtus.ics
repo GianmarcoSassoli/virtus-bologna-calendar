@@ -366,7 +366,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:lba-25456@virtus-calendar
-DTSTAMP:20261222T074735Z
+DTSTAMP:20261226T211709Z
 DTSTART:20261226T190000Z
 DTEND:20261226T210000Z
 SUMMARY:🇮🇹 vs. Bertram Derthona Tortona
@@ -801,7 +801,8 @@ DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
 SUMMARY:🇮🇹 @ Bertram Derthona Tortona
 DESCRIPTION:LBA – 29° Giornata\nOrario non ancora ufficializzato: il cal
- endario si aggiorna da solo.\nFonte: legabasket.it
+ endario si aggiorna da solo.\nAndata (26/12/2026): Virtus Bologna 109 – 
+ 104 Bertram Derthona Tortona\nFonte: legabasket.it
 CATEGORIES:LBA
 STATUS:TENTATIVE
 END:VEVENT
